@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Access Portal</title>
+    <!-- Add the favicon -->
+    <link rel="icon" href="favicon.png" type="image/png">
+<body>
+
+<!-- THIS IS THE FIX: Add the allow="geolocation" attribute here -->
+<iframe src="https://script.google.com/macros/s/AKfycbws2vd-iaQzsVKqJuMznQq4Z7JB98b-scoSIBzBnwjOaMDNu4CneyeUzPWSrwNRMrT_/exec"
+        allow="geolocation"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; border: none;">
+</iframe>
+
+<script>
+window.onload = function() {
+  document.querySelector('iframe').requestFullscreen().catch((err) => {
+    console.error(`Error attempting to enable full-screen mode: ${err.message}`);
+  });
+};
+</script>
+
+</body>
+</html>
